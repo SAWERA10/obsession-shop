@@ -212,3 +212,20 @@ h1,h2{font-family:var(--serif);font-weight:600;line-height:1.08;color:var(--blac
   .card-name{font-size:1rem}
   .footer-grid{grid-template-columns:1fr}
 }
+
+/* UX polish pass 2026-12-01: readability, depth, focus states */
+::selection{background:var(--black);color:var(--cream)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(244,239,231,.94) 0%,rgba(244,239,231,.78) 34%,rgba(244,239,231,0) 62%);z-index:1}
+.hero-copy{z-index:2}
+.hero-img{object-position:center 22%}
+.card{transition:transform .25s ease}
+.card:hover{transform:translateY(-4px)}
+.card-media{box-shadow:0 1px 2px rgba(20,18,14,.05)}
+.card:hover .card-media{box-shadow:0 14px 28px rgba(20,18,14,.13)}
+.btn{transition:opacity .15s ease,transform .15s ease}
+.btn:active{transform:scale(.98)}
+.filter-btn{transition:all .15s ease}
+.add-btn{transition:color .15s ease,border-color .15s ease}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--black);outline-offset:2px}
+.review{border-top:3px solid var(--black)}
+.tile-label{box-shadow:0 -6px 18px rgba(20,18,14,.06)}
